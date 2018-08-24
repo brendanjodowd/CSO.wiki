@@ -8,4 +8,5 @@
 * Work on package requirements. What happens when someone doesn't have rjstat? Does `require()` work? Should I use the following (`require `invisibly returns T/F)? 
 
 `if (!require(package)) install.packages('package')`
+
 `library(package)`
