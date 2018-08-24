@@ -12,3 +12,11 @@
 `library(package)`
 
 Check http://kbroman.org/pkg_primer/pages/depends.html
+
+Note you can check installed packages using `installed.packages()`.
+You can remove packages using `remove.packages("some_package")`. This will allow me to test dependency of rjstat, for example. 
+
+Other useful functions: 
+old.packages() - Tells you what needs updating.
+update.packages() - Updates all packages. Or use specific package name.
+detach("some_package", unload=TRUE) - Detaches the package from your environment, but doesn't uninstall it.
