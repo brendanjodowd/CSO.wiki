@@ -5,18 +5,16 @@
 * Change column heading "short.code" to "table.code". 
 * Think about getting rid of unnecessary files that are committed.
 * Update Description file. It is accessed using `packageDescription("CSO")`
-* Work on package requirements. What happens when someone doesn't have rjstat? Does `require()` work? Should I use the following (`require `invisibly returns T/F)? 
+* Work on package requirements. What happens when someone doesn't have rjstat? Does `require()` work? Should I use the following (`require `invisibly returns T/F)?  
 
-`if (!require(package)) install.packages('package')`
+`if (!require(package)) install.packages('package')`  
+`library(package)`  
 
-`library(package)`
-
-Check http://kbroman.org/pkg_primer/pages/depends.html
-
-Note you can check installed packages using `installed.packages()`.
+Check http://kbroman.org/pkg_primer/pages/depends.html  
+Note you can check installed packages using `installed.packages()`.  
 You can remove packages using `remove.packages("some_package")`. This will allow me to test dependency of rjstat, for example. 
 
-Other useful functions: \n
-old.packages() - Tells you what needs updating.
-update.packages() - Updates all packages. Or use specific package name.
-detach("some_package", unload=TRUE) - Detaches the package from your environment, but doesn't uninstall it.
+Other useful functions:  
+old.packages() - Tells you what needs updating.  
+update.packages() - Updates all packages. Or use specific package name.  
+detach("some_package", unload=TRUE) - Detaches the package from your environment, but doesn't uninstall it.  
