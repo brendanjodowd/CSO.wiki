@@ -4,3 +4,5 @@
 * Change name of cso_database to statbank.
 * Change column heading "short.code" to "table.code". 
 * Think about getting rid of unnecessary files that are committed.
+* Update Description file. It is accessed using `packageDescription("CSO")`
+* Work on package requirements. What happens when someone doesn't have rjstat? Does `require()` work?
