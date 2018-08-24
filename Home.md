@@ -10,3 +10,5 @@
 `if (!require(package)) install.packages('package')`
 
 `library(package)`
+
+Check http://kbroman.org/pkg_primer/pages/depends.html
