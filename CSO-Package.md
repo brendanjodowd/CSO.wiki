@@ -15,6 +15,6 @@ Monthly data on Statbank has the following form (e.g.) 2012M06 for June 2016.
 Similarly Quarterly data takes the form (e.g.) 2017Q2 for Quarter 2 in 2017.  
 In both cases I recommend that the `parse_date_time` function from the lubridate package is used.  
 **Monthly example**  
-`my.data$Month <- parse_date_time(data$Month , "%Y%m")`  
+`some.data$Month <- parse_date_time(some.data$Month , "%Y%m")`  
 **Quarterly example**  
-`my.data$Quarter<- parse_date_time(data$Quarter, "%Y%q")`  
+`some.data$Quarter <- parse_date_time(some.data$Quarter, "%Y%q")`  
