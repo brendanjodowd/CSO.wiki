@@ -1,6 +1,7 @@
 ## About
 Hi! This package provides a convenient means of importing CSO data tables which are stored on Statbank. To install, use the following (requires devtools):  
 `devtools::install_github("brendanjodowd/CSO")`  
+
 Use the function `get_cso()` to import data tables, where the argument is the 5 character code for the data table. To import monthly unemployment data, for example, use:  
 `unemployment.data <- get_cso("MUM01")`  
 
