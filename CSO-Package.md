@@ -3,7 +3,7 @@ Hi! This package provides a convenient means of importing CSO data tables which 
 `devtools::install_github("brendanjodowd/CSO")`  
 
 ### Get Data
-Use the function `get_cso()` to import data tables, where the argument is the 5 character code for the data table. It also tidies up the column names. To import monthly unemployment data, for example, use:  
+Use the function `get_cso()` to import data tables, where the argument is the 5 character code for the data table. To import monthly unemployment data, for example, use:  
 `unemployment.data <- get_cso("MUM01")`  
 
 ### Find Tables
