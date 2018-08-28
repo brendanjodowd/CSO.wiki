@@ -1,0 +1,41 @@
+GADM, the Database of Global Administrative areas. https://gadm.org/download_country_v3.html  
+Disclaimer on their website: _The data are freely available for academic use and other non-commercial use. Redistribution, or commercial use is not allowed without prior permission._   
+Dublin is one unit. North of Ireland would have to be brought in from UK map.
+
+The Census 2016 files appear to be here: http://census2016.geohive.ie/  
+This is a collaboration between CSO, OSI, and GeoHive - _'GeoHive is an initiative by Ordnance Survey Ireland to provide easy access to publically available spatial data'_  
+The GeoHive website links to census2016.geohive  
+Note that SAPMAP uses ARCGIS, but Clare looks a bit crap in this.
+
+Census 2011 boundaries: http://census.cso.ie/censusasp/saps/boundaries/ED_SA%20Disclaimer1.htm  
+Note however that 26 new towns were added in Census 2016. See details here https://www.cso.ie/en/census/census2016reports/census2016boundaryfiles/  
+This might be good for counties.  
+Constituency boundaries for 2007 and 2013 are also available there.  
+Small areas and electoral divisions are there too.  
+Note these are all also available on data.gov.ie here: https://data.gov.ie/dataset/census-2011-boundary-files  
+
+A few CSO maps are also hosted at the Irish Spatial Data Exchange, though this seems to relate to Census 2011. This is developed and operated by the Marine Institute in partnership with AIRO. http://catalogue.isde.ie  
+
+AIRO generally use Open Street Maps so would be bound by their licence, as with townlands.ie, but sometimes not.  
+Information on the AIRO set of maps here: http://airo.maynoothuniversity.ie/datastore   
+
+UCD LibGuides, a list of maps from around the web.
+http://libguides.ucd.ie/gisguide/FindSpatialData
+
+UCD LibGuides links to autoaddress.ie, which has the Eircode shapefiles. https://www.autoaddress.ie/support/developer-centre/resources/routing-key-boundaries  
+
+Northern Ireland outlines are available here, but this might be overkill. http://osni-spatial-ni.opendata.arcgis.com/datasets/7b4d7233086b459aa3b3adea8f5b0b6b_0  
+
+Townlands.ie https://www.townlands.ie/page/download/  
+This has counties and electoral divisions, though it does say that it's a work in progress. 
+Disclaimer: _Since this is derived from OpenStreetMap data, it's under the same licence as that. Namely the Open Data Commons Open Database License (ODbL). Consult the OpenStreetMap Copyright guide for more information._  
+A summary of the Open Data License:  
+You are free:
+* To Share: To copy, distribute and use the database.
+* To Create: To produce works from the database.
+* To Adapt: To modify, transform and build upon the database.
+As long as you:
+* Attribute: You must attribute any public use of the database, or works produced from the database, in the manner specified in the ODbL. For any use or redistribution of the database, or works produced from it, you must make clear to others the license of the database and keep intact any notices on the original database.
+* Share-Alike: If you publicly use any adapted version of this database, or works produced from an adapted database, you must also offer that adapted database under the ODbL.
+* Keep open: If you redistribute the database, or an adapted version of it, then you may use technological measures that restrict the work (such as DRM) as long as you also redistribute a version without such measures.
+
