@@ -14,7 +14,13 @@ Constituency boundaries for 2007 and 2013 are also available there.
 Small areas and electoral divisions are there too.  
 Note these are all also available on data.gov.ie here: https://data.gov.ie/dataset/census-2011-boundary-files  
 
+OSI maps can be found on data.gov.ie here: https://data.gov.ie/organization/ordnance-survey-ireland  
+Their own open data page is here: https://data-osi.opendata.arcgis.com/  
+
+Look at Pobal Maps, they seem to have some data on the deprivation index by small area: https://maps.pobal.ie/#/Map  
+
 A few CSO maps are also hosted at the Irish Spatial Data Exchange, though this seems to relate to Census 2011. This is developed and operated by the Marine Institute in partnership with AIRO. http://catalogue.isde.ie  
+Note that a link on AIRO to geoportal directs to ISDE, so they may be the same thing.  
 
 AIRO generally use Open Street Maps so would be bound by their licence, as with townlands.ie, but sometimes not.  
 Information on the AIRO set of maps here: http://airo.maynoothuniversity.ie/datastore   
@@ -38,4 +44,16 @@ As long as you:
 * Attribute: You must attribute any public use of the database, or works produced from the database, in the manner specified in the ODbL. For any use or redistribution of the database, or works produced from it, you must make clear to others the license of the database and keep intact any notices on the original database.
 * Share-Alike: If you publicly use any adapted version of this database, or works produced from an adapted database, you must also offer that adapted database under the ODbL.
 * Keep open: If you redistribute the database, or an adapted version of it, then you may use technological measures that restrict the work (such as DRM) as long as you also redistribute a version without such measures.
+
+Deprivation data for small areas, electoral areas and counties: http://trutzhaase.eu/deprivation-index/the-2016-pobal-hp-deprivation-index-for-small-areas/  
+Deprivation data also seems to be available here: https://data.gov.ie/dataset/pobal-hp-deprivation-index  
+
+Disclaimer on OSI licence:  
+What licencing restrictions will apply?
+
+The main goal of open data initiatives is to ensure that the restrictions on using and disseminating the data are minimal.  
+As part of this, any data released by OSi will be free to use as long as we are attributed as the content creator.  
+A standard Creative Commons licence  (https://creativecommons.org/licenses/by/4.0/legalcode) applies to this data.  
+Under this licence you are free to copy and redistribute the material in any medium or format and remix, transform, and build upon the material for any purpose, even commercially.  
+However in doing so you must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.  
 
