@@ -66,3 +66,4 @@ Our intellectual property (IP) is made available under Open Government Licence t
 Digital boundary products and reference maps are supplied under the Open Government Licence. You must use the following copyright statements when you reproduce or use this material:
 * Contains National Statistics data © Crown copyright and database right [year]  
 * Contains OS data © Crown copyright and database right [year]  
+See here: https://www.ons.gov.uk/methodology/geography/geographicalproducts/opengeography  
