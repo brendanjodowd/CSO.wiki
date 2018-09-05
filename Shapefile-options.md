@@ -58,4 +58,11 @@ Under this licence you are free to copy and redistribute the material in any med
 However in doing so you must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.  
 
 ## Outline of Northern Ireland  
-Taken from Office for National Statistics Open Geography Portal http://geoportal.statistics.gov.uk/datasets/d62b57faf8e14987aaabaf2416a3537f_0
+Taken from Office for National Statistics Open Geography Portal http://geoportal.statistics.gov.uk/datasets/d62b57faf8e14987aaabaf2416a3537f_0  
+
+**A note on their licensing**
+Our intellectual property (IP) is made available under Open Government Licence terms and conditions, but where a third-party IP is included in the product, additional terms may apply (see 'Licences' link in Related Links).  
+**More**
+Digital boundary products and reference maps are supplied under the Open Government Licence. You must use the following copyright statements when you reproduce or use this material:
+* Contains National Statistics data © Crown copyright and database right [year]  
+* Contains OS data © Crown copyright and database right [year]  
