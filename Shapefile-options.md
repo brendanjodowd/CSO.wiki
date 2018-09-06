@@ -1,3 +1,5 @@
+**This section of the wiki contains my own notes about available maps. Comments here about licences and use are not authoritative. Check with the individual creators for permission regarding their use.**  
+
 GADM, the Database of Global Administrative areas. https://gadm.org/download_country_v3.html  
 Disclaimer on their website: _The data are freely available for academic use and other non-commercial use. Redistribution, or commercial use is not allowed without prior permission._   
 Dublin is one unit. North of Ireland would have to be brought in from UK map.
