@@ -1,6 +1,7 @@
 ## To Do
 * Modify `get_cso `so that it identifies "Month" "Year" and "Quarter" variables, and converts these into some numeric format, or provides a numeric alternative.
 * Maybe include shapefiles for producing maps of Census data, or supply a vignette using shapefiles.
+* Add a theme as a function, e.g. `theme_cso_maps()` so that axes are easily removed. See info [here](https://stackoverflow.com/questions/29536904/saving-own-ggplot-theme-in-package-and-document-it) and [here](https://community.rstudio.com/t/adding-ggplot-themes-and-color-palettes-to-a-package/2418).
 
 ### On Maps  
 * Add NI outline  
