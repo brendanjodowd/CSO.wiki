@@ -1,11 +1,9 @@
 ## To Do
-* Modify `get_cso` so that it identifies "Month" "Year" and "Quarter" variables, and converts these into some numeric format, or provides a numeric alternative.
-* Maybe include shapefiles for producing maps of Census data, or supply a vignette using shapefiles. - NOTE: I would have to decide on a policy for choosing a date within each month/quarter. README covers use of parse_date_time for simple conversion.  
-* Add a theme as a function, e.g. `theme_cso_maps()` so that axes are easily removed. See info [here](https://stackoverflow.com/questions/29536904/saving-own-ggplot-theme-in-package-and-document-it) and [here](https://community.rstudio.com/t/adding-ggplot-themes-and-color-palettes-to-a-package/2418).
+* Modify `get_cso` so that it identifies "Month" "Year" and "Quarter" variables, and converts these into some numeric format, or provides a numeric alternative. - NOTE: I would have to decide on a policy for choosing a date within each month/quarter. README covers use of parse_date_time for simple conversion.  
+* Have a reasonably good NI outline. Need to remove State from `counties` and `admin_counties` and add NI.  Then produce at least one good vignette.    
+* Add `theme_cso_maps()` function, including documentation. See info [here](https://stackoverflow.com/questions/29536904/saving-own-ggplot-theme-in-package-and-document-it) and [here](https://community.rstudio.com/t/adding-ggplot-themes-and-color-palettes-to-a-package/2418).
 
-### On Maps  
-* Add NI outline  
-* Find County outlines (as opposed to admin county outlines)
+
 
 ## Useful Code  
 Note you can check installed packages using `installed.packages()`.  
@@ -16,7 +14,9 @@ Other useful functions:
 `update.packages()` - Updates all packages. Or use specific package name.  
 `detach("some_package", unload=TRUE)` - Detaches the package from your environment, but doesn't uninstall it.  
 
-## Old Dev Notes
+## Old Dev Notes  
+* Add NI outline (DONE, sort of)  
+* Find County outlines (DONE)  
 * Make an error message when a non-legitimate table code is passed to get_cso. DONE
 * In help file for get_cso, change reference from table_name to table.code. DONE
 * Change name of cso_database to statbank. DONE
