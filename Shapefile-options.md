@@ -16,7 +16,9 @@ Constituency boundaries for 2007 and 2013 are also available there.
 Small areas and electoral divisions are there too.  
 Note these are all also available on data.gov.ie here: https://data.gov.ie/dataset/census-2011-boundary-files 
 
-Good boundary data for NI available [here](https://www.opendatani.gov.uk/dataset/osni-open-data-largescale-boundaries-county-boundaries1). Their licensing info can be found [here](http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
+Good boundary data for NI available [here](https://www.opendatani.gov.uk/dataset/osni-open-data-largescale-boundaries-county-boundaries1). Their licensing info can be found [here](http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).  
+
+Info on the projection used by OSNI is [here](https://epsg.io/29901).
 
 OSI maps can be found on data.gov.ie here: https://data.gov.ie/organization/ordnance-survey-ireland  
 Their own open data page is here: https://data-osi.opendata.arcgis.com/  
