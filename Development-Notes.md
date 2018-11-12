@@ -5,6 +5,7 @@
 * Other regions to include as maps:
     * Province
     * Regional Veterinary Offices
+    * Region Visited (similar to NUTS)
 
 
 
