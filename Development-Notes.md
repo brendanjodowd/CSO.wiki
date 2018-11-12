@@ -6,6 +6,7 @@
     * Province
     * Regional Veterinary Offices
     * Region Visited (similar to NUTS)
+    * All 32 counties, as in EDA03
 
 
 
