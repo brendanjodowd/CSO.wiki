@@ -4,6 +4,7 @@
 * Add `theme_cso_maps()` function, including documentation. See info [here](https://stackoverflow.com/questions/29536904/saving-own-ggplot-theme-in-package-and-document-it) and [here](https://community.rstudio.com/t/adding-ggplot-themes-and-color-palettes-to-a-package/2418).
 * Other regions to include as maps:
     * Province
+    * Regional Veterinary Offices
 
 
 
